@@ -1,4 +1,4 @@
-const token = "ADQWREQW561D32AWS1D6"
-const CNPJ = "13278005000122"
+const token = "SEU_TOKEN_AQUI"
+const CNPJ = "CNPJ_EMITENTE"
 
 module.exports = {token, CNPJ}
