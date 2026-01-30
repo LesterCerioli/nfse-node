@@ -4,7 +4,7 @@ const util = require("../../api_module/util");
 const { chdir } = require('process');
 'use strict';
 
-const url = "https://nfsenacionalhml.ns.eti.br/nfse/get"
+const url = "https://nfsenacional.ns.eti.br/nfse/get"
 
 class Body {
     constructor(chNFSe, chDPS, CNPJ, tpDown, tpAmb) {

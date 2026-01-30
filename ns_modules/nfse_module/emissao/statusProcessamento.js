@@ -1,6 +1,6 @@
 const nsAPI = require('../../api_module/nsAPI');
 const { gravarLinhaLog } = require('../../api_module/util');
-const url = "https://nfsenacionalhml.ns.eti.br/nfse/issue/status"
+const url = "https://nfsenacional.ns.eti.br/nfse/issue/status"
 
 class Body {
    constructor(CNPJ, nsNRec, tpAmb) {
