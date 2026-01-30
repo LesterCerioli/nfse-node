@@ -84,7 +84,6 @@ Podemos acessarmos os dados de retorno e aplicarmos validações da seguinte for
                    // Documento autorizado com sucesso
                    var cStat = retorno.cStat
                    var chNFSe = retorno.chNFSe
-                   var nProt = retorno.nProt
                    var statusDownload = retorno.statusDownload
 
                    if (retorno.statusDownload == "200") {
