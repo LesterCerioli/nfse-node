@@ -56,7 +56,7 @@ O retorno deste método é um objeto json contendo um compilado dos retornos dos
            statusDownload: 200,
            cStat: 100,
            motivo: 'Consulta realizada com sucesso',
-           xMotivo: 'Autorizado o uso da NF-e',
+           xMotivo: 'Autorizado o uso da NFS-e',
            nsNRec: '3753664',
            chNFSe: '31062002213278005000122000000000002926016153125604',
            chDPS: '310620021327800500012200001000000000000029',
